@@ -1,0 +1,18 @@
+
+<mat-card class="mt-5">
+  <mat-card-title-group>
+    <mat-card-title>{{ getCards.title }}</mat-card-title>
+    <img mat-card-lg-image [src]="getCards.img" alt="{{ getCards.title }}">
+  </mat-card-title-group>
+
+  <mat-card-content>
+    {{ getCards.content }}
+  </mat-card-content>
+
+  <mat-divider></mat-divider>
+
+  <div class="actions d-flex justify-content-between ">
+    <button mat-raised-button color="primary">Edit</button>
+    <button mat-raised-button color="accent">Remove</button>
+  </div>
+</mat-card>
