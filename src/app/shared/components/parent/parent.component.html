@@ -1,0 +1,6 @@
+<h1 class="text-center bg-danger mt-4 p-4">@input Decorator Task</h1>
+<div 
+    *ngFor="let cards of mobileArr"
+    class="col-12">
+      <app-child [mobile]="cards"></app-child>
+</div>

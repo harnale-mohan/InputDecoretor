@@ -11,5 +11,6 @@ import { Icards } from '../../models/modules'
 export class techComponent {
 
     @Input() getTechCards !: Icards;
+
     
 }

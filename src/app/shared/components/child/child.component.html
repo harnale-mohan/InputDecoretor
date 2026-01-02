@@ -1,0 +1,78 @@
+<!-- <mat-card class="example-card">
+  <mat-card-header>
+    <div mat-card-avatar class="example-header-image"></div>
+    <mat-card-title class="text-center">{{ mobile.name }}</mat-card-title>
+  </mat-card-header>
+  <img mat-card-image [src]="mobile.image" alt="Photo of a Shiba Inu">
+  <mat-card-content>
+    <p>
+      {{ mobile.features }}
+    </p>
+  </mat-card-content>
+  <mat-card-actions>
+    <button mat-button>LIKE</button>
+    <button mat-button>SHARE</button>
+  </mat-card-actions>
+</mat-card> -->
+
+<div class="container bg-primary">
+  <div class="row justify-content-center">
+    <div class="col-md-12">
+      <div class="card w-100 mt-4">
+
+        <!-- Card Body -->
+        <div class="card-body">
+
+          <div class="row align-items-center text-center">
+
+            <!-- Image Section -->
+            <div class="col-md-6 mb-4 text-center">
+              <img
+                [src]="mobile.image || 'https://media.istockphoto.com/id/2173059563/vector/coming-soon-image-on-white-background-no-photo-available.jpg?s=612x612&w=0&k=20&c=v0a_B58wPFNDPULSiw_BmPyhSNCyrP_d17i2BPPyDTk='"
+                class="img-fluid" width="400" height="400"
+                alt="mobile image">
+    
+            </div>
+
+            <!-- Content Section -->
+            <div class="col-md-6">
+              <div class="d-flex justify-content-end mb-2">
+
+                <h2
+                  [ngClass]="{
+                    'bg-success': mobile.rating >= 3,
+                    'bg-warning': mobile.rating >= 2 && mobile.rating < 3,
+                    'bg-danger': mobile.rating < 2
+                  }"
+                  class="text-white px-2 rounded">
+                  {{ mobile.rating }}
+                </h2>
+
+              </div>
+
+              <h3  class="text-primary">
+                <strong>BRAND :- {{ mobile.brand }}</strong>
+              </h3>
+
+              <h4 class="text-primary">
+                <strong>NAME :- {{ mobile.name }}</strong>
+              </h4>
+
+              <p class="text-primary">
+                <strong>{{ mobile.features }}</strong>
+              </p>
+
+              <h2 class="prise text-success">
+                <strong>Prise:-{{ mobile.price }}</strong>
+              </h2>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>

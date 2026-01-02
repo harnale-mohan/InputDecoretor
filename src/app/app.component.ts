@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { Icards, InatureCards } from './shared/models/modules';
-import { natureCards, techCards } from './shared/shared/data';
+import { mobileProducts } from './shared/const/data';
 
 @Component({
   selector: 'app-root',
@@ -10,7 +10,4 @@ import { natureCards, techCards } from './shared/shared/data';
 export class AppComponent {
   title = 'InputDecoretor';
 
-  natureCardsArr : Array<InatureCards> = natureCards;
-
-  techCardArr : Array<Icards> = techCards;
 }
